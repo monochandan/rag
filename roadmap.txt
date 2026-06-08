@@ -1,0 +1,29 @@
+.venv/Scripts/activate, source .venv/bin/activate
+pip install uv
+uv init
+uv add langchain langchain-core langchain-core langgraph langchain-openai langchain-anthropic python-dotenv
+
+-
+Paid for OPEN AI API, ANTHROPIC API
+
+- 
+DOCUMENT LOADER
+
+-
+uv add langchain_community
+
+- 
+uv add pypdf
+-
+
+chunking
+
+-
+https://developers.openai.com/api/docs/models/text-embedding-3-small
+
+- 
+
+uv add google-genai
+
+-
+
